@@ -42,7 +42,8 @@ Answer with analysis, methodology, and conclusions.
 
 ---
 
-### Question 6: [Insert question here]
+### Question 6: [How can we predict individual customer preferences and needs for marketing purposes?
+]
 > *(120-150 words placeholder)*  
 
 ---
