@@ -72,10 +72,11 @@ Write an introduction about the project objective, dataset description, methods 
 
 ---
 
-### Question 9: [Insert question here]
-- **Data and Analysis:**  
-- **Key Insight:**  
-- **Business Impact:**   
+### Question 9: How do we balance personalization with cost-effectiveness in marketing campaigns?
+- **Data and Analysis:**  We applied KMeans clustering to segment clients based on demographic, financial, and behavioral features. This segmentation informed our Multi-Armed Bandit (MAB) and Reinforcement Learning (RL) approach for optimizing marketing strategies. Key features for MAB and RL included cost, customer lifetime value, and demographic attributes, ensuring a data-driven selection of personalized marketing strategies.  
+- **Key Insight:**   Clients were grouped into three distinct clusters, with Cluster 0 identified as the high-value segment. This group is financially stable and responds well to engagement efforts. Analysis revealed that higher personalization increases marketing costs. While tailored strategies improve engagement and conversion, cost management is essential for sustainability.
+- **Business Impact:**  To balance personalization and cost, three strategies are proposed: ‘broad-based’ for general outreach, ‘group-based’ for segment-level personalization, and ‘AI-based’ for highly tailored engagement. The optimal strategy is chosen based on client characteristics and personalization budget.
+  
 
 ---
 
