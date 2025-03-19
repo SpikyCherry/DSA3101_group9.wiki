@@ -43,10 +43,11 @@ Answer with analysis, methodology, and conclusions.
 ---
 
 ### Question 6: [How can we predict individual customer preferences and needs for marketing purposes?]
-> *Data and Analysis: We categorized the features into three categories: user demographics, product attributes and campaign interactions, and then used them to build a modified Deep Structured Semantic Model to predict customer behaviour and preference for products. Data synthesis was employed to generate product features such as deposit terms and interest rates based on realistic backgrounds.
+> Data and Analysis: We categorized the features into three categories: user demographics, product attributes and campaign interactions, and then used them to build a modified Deep Structured Semantic Model to predict customer behaviour and preference for products. Data synthesis was employed to generate product features such as deposit terms and interest rates based on realistic backgrounds.
+
 Key insight: Customers generally prefer deposits with shorter terms and higher interest rates, which is consistent in real scenarios. Customers who are above 45 and have white-collar jobs are more willing to make a deposit.
+
 Business impact: The model could facilitate the marketing campaign by filtering out those customers who are not likely to deposit under default terms and interest rates. Therefore the campaign could be delivered to more promising potential customers and reduce unnecessary costs. The model could also infer individual customers’ preferred terms and interest rates, making the campaign more target-specific and oriented. The success rates would be improved by catering to personal preferences and promoting personalized recommendations.
-*  
 
 ---
 
