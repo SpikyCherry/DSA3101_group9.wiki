@@ -17,9 +17,9 @@ Write an introduction about the project objective, dataset description, methods 
 
 ## Answers to the 10 Business Questions
 ### Question 1: [Insert question here]
-- **Data and Analysis:**  
-- **Key Insight:**  
-- **Business Impact:**  
+- **Data and Analysis:** We used customer attributes and transactional data to build multiple clustering models for customer segmentation. We then evaluated each model using validation metrics and domain knowledge and identified the most useful clusters that highlighted distinct customer behaviors and financial engagement patterns.
+- **Key Insight:** Our analysis revealed distinct customer segments with unique banking behaviors, financial needs, and engagement levels. These included clusters of more high-value customers, financially stable but disengaged customers, and financially constrained individuals.
+- **Business Impact:** By identifying these customer segments, the business can optimise marketing strategies by tailoring campaigns to each cluster’s unique needs. Additionally, customer retention can be improved through personalised products, targeted incentives, and enhanced engagement strategies. Beyond marketing, these insights allow the business to refine financial product offerings to better align with customer preferences and spending habits.
 
 ---
 
