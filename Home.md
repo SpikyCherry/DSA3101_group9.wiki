@@ -30,10 +30,10 @@ Write an introduction about the project objective, dataset description, methods 
 
 ---
 
-### Question 3: [Insert question here]
-- **Data and Analysis:**  
-- **Key Insight:**  
-- **Business Impact:**  
+### Question 3: How do customer behaviors vary across different segments?
+- **Data and Analysis**: We analyzed customer behaviors across five segments by categorizing features into transaction history, product usage, and bank engagement. Heat maps revealed feature correlations, while violin plots highlighted distribution patterns and variations. Key segment behaviors were identified with statistical evidence.
+- **Key Insight**: Transaction data reflects financial profiles and spending volatility, product usage indicates investment attitudes and bank engagement signals loyalty. Variability in spending can suggest financial flexibility or instability, while investment behaviors reveal risk tolerance.
+- **Business Impact**: Banks can enhance marketing effectiveness with personalized strategies. Travel rewards and business expense tools cater to high-income, financially independent customers' dynamic spending. For lower-income, risk-averse individuals, subscription-based cashback offers or low-risk investment incentives provide financial security. Tailoring campaigns to customer behavior ensures higher engagement and loyalty.
 
 ---
 
