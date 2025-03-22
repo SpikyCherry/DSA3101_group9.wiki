@@ -45,9 +45,9 @@ Write an introduction about the project objective, dataset description, methods 
 ---
 
 ### Question 5: [Insert question here]
-- **Data and Analysis:**  
-- **Key Insight:**  
-- **Business Impact:**  
+- **Data and Analysis:**:Based on our previous customer segmentation models and evaluations, we have identified five distinct customer groups, making our dataset labeled. To ensure high accuracy in assigning new customers to the correct clusters, we experimented with Decision Trees, Random Forest, and XGBoost. Among these, XGBoost, with its boosting mechanism, proved particularly effective in reducing bias. As a result, when real-time data is introduced, the model consistently delivers highly accurate classifications.
+- **Key Insight:**:Real-time segmentation methods that can effectively balance bias and variance should be implemented to enhance the accuracy of customer behaviours. This is because of the high risk of overfit when large volumes of real-time data are introduced. 
+- **Business Impact:**: Real-time segmentation enhances personalised marketing, ad targeting, pricing strategies and customer support. It will reduce costs, increase engagement and optimize resources, boosting customer satisfaction and business growth. 
 
 ---
 
