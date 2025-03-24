@@ -80,7 +80,7 @@ Write an introduction about the project objective, dataset description, methods 
 
 ---
 
-### Question 10: [Insert question here]
+### Question 10: How can we use ML to predict and mitigate customer churn?
 - **Data and Analysis:** We built an XGBoost churn prediction model using customer behavioral data, including transaction counts, transaction amounts, inactivity periods, changes in spending behavior, product holdings, and engagement frequency. SHAP analysis identified that lower transaction counts, lower transaction amounts, prolonged inactivity, and declining spending patterns are strong churn predictors. 
 - **Key Insight:** Customers who reduce transaction frequency or amount, show inactivity, or hold fewer products are at a high risk of churning. Additionally, lower customer engagement and sudden drops in activity are early warning signs.
 - **Business Impact:** To reduce churn, the business should focus on incentivizing frequent usage through tiered rewards and spend-based bonuses, re-engage inactive customers via targeted campaigns, and monitor sudden transaction drops with timely interventions. Cross-selling additional products and increasing engagement touchpoints, such as newsletters and financial health check-ins, can further strengthen customer loyalty and reduce churn risk.
