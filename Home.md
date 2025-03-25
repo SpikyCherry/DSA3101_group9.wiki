@@ -98,8 +98,6 @@ Multi-Armed Bandit (MAB) models dynamically optimize campaign parameters in real
 
 Moreover, customers with decreased transactions, inactivity, or fewer products are at high risk of churning. Businesses must implement relevant re-engagement strategies to strengthen customer loyalty and reduce churn.
 
-
-
 ---
 
 ## Recommendations
@@ -112,8 +110,3 @@ In conclusion, our analysis has provided valuable insights into customer segment
 
 Moving forward, the next steps involve integrating real-time segmentation models to improve marketing adaptability, refining predictive models to better anticipate customer needs, and continuously optimizing campaign parameters using data-driven decision-making. Additionally, implementing automated intervention strategies for high-risk churn customers will be essential in maintaining long-term customer loyalty. By embracing these data-driven approaches, businesses can not only enhance customer engagement and satisfaction but also maximize return on investment through efficient resource allocation. The ongoing refinement of these models and strategies will ensure sustained growth and competitiveness in an increasingly dynamic market landscape.
 
-
----
-
-## Appendix (Optional)
-- Add links to code, dashboards, or additional visualizations if relevant.
