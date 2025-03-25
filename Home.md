@@ -44,7 +44,7 @@ This project aims to address these personalization challenges by developing scal
 ### Question 4: [Insert question here]
 - **Data and Analysis:**  The dataset comprises ~39,000 customer records with 21 features capturing demographic, financial, and campaign interaction details based on Bank Telemarketing. We analysed based on whether the person responded positively to the campaign, applied logistic regression and random forest to extract the few most relevant features to customer conversion rate
 - **Key Insight:**  Customer Engagement metrics showcase the highest relevance to customer satisfaction, with sensitivity to economic factors. Call duration was the strongest predictor of conversion, with longer calls relating to higher success. Customers who stay on the call longer are more likely to respond positively. Customers who were contacted had a higher conversion rate, while economic indicators influenced customer responsiveness.
-- **Business Impact:**  These findings highlight the importance of optimizing call timing and frequency to maximize campaign efficiency. By prioritizing interactions based on customer behavior, businesses can improve response rates and overall success.
+- **Business Impact:**  These findings highlight the importance of optimizing call timing and frequency to maximize campaign efficiency. By prioritizing interactions during high-conversion periods and tailoring engagement strategies based on customer behavior, businesses can improve response rates and overall success.
 
 
 ---
