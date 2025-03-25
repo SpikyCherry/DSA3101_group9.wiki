@@ -11,7 +11,10 @@
 
 ## Project Overview
 > *(200-250 words placeholder)*
-Write an introduction about the project objective, dataset description, methods used, and key focus areas.
+The global banking industry is undergoing rapid transformation driven by shifting customer expectations, digitalization, and tighter regulatory requirements. As banks move from product-centric to customer-centric strategies, personalization has emerged as a key competitive differentiator. However, many institutions struggle to harness customer data effectively due to fragmented data sources, outdated legacy systems, and limited real-time processing capabilities. Even in advanced financial markets like Singapore, banks such as DBS and UOB face challenges scaling personalized marketing despite having abundant customer data—resulting in generic campaigns, low engagement, and increased churn.
+Ineffective personalization leads to significant business problems: higher customer acquisition costs (CAC), reduced retention, and lost revenue opportunities. Poorly targeted campaigns can waste up to 45% of marketing budgets (Gartner, 2021), while irrelevant communications can increase churn by up to 3 times (Deloitte, 2021) and damage brand trust—71% of consumers lose confidence in brands when they receive impersonal messages (Edelman, 2020). Solving this challenge is essential, as effective personalization can reduce CAC by 20–30% (McKinsey, 2022) and increase revenue by 10–15% through improved engagement and cross-selling (PwC, 2023).
+This project aims to address these personalization challenges by developing scalable, accurate, and adaptive machine learning solutions that enable real-time, multi-format, and globally relevant marketing. By reducing customer churn and improving targeting, banks can deliver more impactful experiences and stay competitive in an increasingly digital and diverse industry landscape.
+
 
 ---
 
