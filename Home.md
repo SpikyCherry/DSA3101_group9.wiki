@@ -27,10 +27,10 @@ This project aims to address these personalization challenges by developing scal
 
 ---
 
-### Question 2: [Insert question here]
-- **Data and Analysis:**  
-- **Key Insight:**  
-- **Business Impact:**  
+### Question 2: What factors are most strongly correlated with customer engagement in marketing campaigns?
+- **Data and Analysis:** We analyzed customer attributes and transaction data using decision tree models and logistic regression to identify key drivers of engagement in marketing campaigns. By evaluating feature importance and coefficient values, we determined the most influential factors.
+- **Key Insight:** Both models highlight total transaction count as the most critical factor, but they differ in secondary drivers. The decision tree model shows that total revolving balance is the next strongest factor, while logistic regression indicates that total transaction amount has a greater impact. This suggests that engagement is primarily driven by transaction frequency, with revolving balance and spending level also playing significant roles depending on the analytical approach.
+- **Business Impact:** These insights allow businesses to refine marketing strategies by prioritizing customers with high transaction frequency. High revolving balance customers may respond well to financial incentives, while high spenders can be targeted with exclusive offers. By tailoring engagement efforts based on these factors, businesses can optimize campaign effectiveness and improve customer retention.
 
 ---
 
@@ -41,7 +41,7 @@ This project aims to address these personalization challenges by developing scal
 
 ---
 
-### Question 4: [Insert question here]
+### Question 4: What are the key performance indicators (KPIs) for assessing the success of marketing campaigns?
 - **Data and Analysis:**  The dataset comprises ~39,000 customer records with 21 features capturing demographic, financial, and campaign interaction details based on Bank Telemarketing. We analysed based on customer conversion rate (whether the person responded positively to the campaign), and applied logistic regression and random forest to extract the few most relevant features.
 - **Key Insight:**  Customer Engagement metrics showcased the highest relevance to customer satisfaction, with sensitivity to economic factors. Call duration was the strongest predictor of conversion, with longer calls relating to higher success. Customers who stay on the call longer are more likely to respond positively. Customers who were contacted had a higher conversion rate, while economic indicators influenced customer responsiveness.
 - **Business Impact:**  These findings highlight the importance of optimizing call timing and frequency to maximize campaign efficiency. By prioritizing interactions during high-conversion periods and tailoring engagement strategies based on customer behavior, businesses can improve response rates and overall success.
@@ -49,7 +49,7 @@ This project aims to address these personalization challenges by developing scal
 
 ---
 
-### Question 5: [Insert question here]
+### Question 5: How could real-time segmentation enhance the accuracy of our marketing campaigns?
 - **Data and Analysis**:Based on our previous customer segmentation models and evaluations, we have identified five distinct customer groups, making our dataset labeled. To ensure high accuracy in assigning new customers to the correct clusters, we experimented with Decision Trees, Random Forest, and XGBoost. Among these, XGBoost, with its boosting mechanism, proved particularly effective in reducing bias. As a result, when real-time data is introduced, the model consistently delivers highly accurate classifications.
 - **Key Insight**:Real-time segmentation methods that can effectively balance bias and variance should be implemented to enhance the accuracy of customer behaviours. This is because of the high risk of overfit when large volumes of real-time data are introduced. 
 - **Business Impact**: Real-time segmentation enhances personalised marketing, ad targeting, pricing strategies and customer support. It will reduce costs, increase engagement and optimize resources, boosting customer satisfaction and business growth. 
@@ -63,17 +63,17 @@ This project aims to address these personalization challenges by developing scal
 
 ---
 
-### Question 7: [Insert question here]
-- **Data and Analysis:**  
-- **Key Insight:**  
-- **Business Impact:**  
+### Question 7: How can we dynamically optimize campaign parameters to maximize engagement and conversion rates?
+- **Data and Analysis:** We implemented a Multi-Armed Bandit (MAB) model using Thompson Sampling to continuously adapt campaign parameters (offers, timing, and audience segmentation) based on real-time customer interactions. Key variables included conversion rate, fatigue score, and engagement levels to balance exploration and exploitation. 
+- **Key Insight:** Campaign strategies that dynamically adjust based on customer engagement patterns and fatigue levels outperform static marketing approaches, leading to a higher conversion rate while minimizing overexposure.
+- **Business Impact:** By leveraging real-time data-driven adjustments, marketing teams can increase engagement efficiency and reduce wasted ad spend. We recommend integrating automated decision-making models into campaign management to ensure continuous optimization.
 
 ---
 
-### Question 8: [Insert question here]
-- **Data and Analysis:**  
-- **Key Insight:**  
-- **Business Impact:**  
+### Question 8: How can we measure and maximize the Return on Investment (ROI) for personalized marketing campaigns?
+- **Data and Analysis:** We calculated ROI using Customer Acquisition Cost (CAC), Customer Lifetime Value (CLV), and Conversion Rate (CR) for different campaigns and applied optimization techniques to identify the key variables that have the greatest impact on ROI. Scenario analysis was conducted by adjusting variables such as strategy and outreach frequency to understand their impact on ROI and identify the most effective campaign for maximizing returns.
+- **Key Insight:** Campaigns targeting high-CLV customers with optimized outreach frequency and strategies consistently yielded the highest ROI. Scenario analysis showed that adjusting budget allocation towards high-performing customer segments improves marketing efficiency and overall returns. 
+- **Business Impact:** By focusing on high-CLV customers and optimizing outreach frequency and strategy, businesses can maximize ROI and improve marketing efficiency. Allocating budgets toward high-performing customer(high CLV/success rate) segments reduces wasted spending and increases profitability. 
 
 ---
 
