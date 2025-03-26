@@ -1,12 +1,5 @@
 # Machine Learning for Personalized Marketing Campaigns in Banking
 
-## Table of Contents
-1. [Project Overview](#project-overview)
-2. [Answers to the 10 Business Questions](#answers-to-the-10-business-questions)
-3. [Insights and Business Impact](#insights-and-business-impact)
-4. [Recommendations](#recommendations)
-5. [Conclusion and Next Steps](#conclusion-and-next-steps)
-
 ---
 
 ## Project Overview
@@ -20,14 +13,14 @@ This project aims to address these personalization challenges by developing scal
 ---
 
 ## Answers to the 10 Business Questions
-### Question 1: How can we segment customers effectively based on their banking behavior and preferences?
+**Question 1: How can we segment customers effectively based on their banking behavior and preferences?**
 - **Data and Analysis:** We used customer attributes and transactional data to build multiple clustering models for customer segmentation. We then evaluated each model using validation metrics and domain knowledge and identified the most useful clusters that highlighted distinct customer behaviors and financial engagement patterns.
 - **Key Insight:** Our analysis revealed distinct customer segments with unique banking behaviors, financial needs, and engagement levels. These included clusters of more high-value customers, financially stable but disengaged customers, and financially constrained individuals.
 - **Business Impact:** By identifying these customer segments, the business can optimise marketing strategies by tailoring campaigns to each cluster’s unique needs. Additionally, customer retention can be improved through personalised products, targeted incentives, and enhanced engagement strategies. Beyond marketing, these insights allow the business to refine financial product offerings to better align with customer preferences and spending habits.
 
 ---
 
-### Question 2: What factors are most strongly correlated with customer engagement in marketing campaigns?
+**Question 2: What factors are most strongly correlated with customer engagement in marketing campaigns?**
 - **Data and Analysis:** We analyzed customer attributes and transaction data using decision tree models and logistic regression to identify key drivers of engagement in marketing campaigns. By evaluating feature importance and coefficient values, we determined the most influential factors.
 - **Key Insight:** Both models highlight total transaction count as the most critical factor, but they identify different secondary drivers. The decision tree model identifies total revolving balance as the second most important factor, while logistic regression suggests that total transaction amount has a greater impact. This suggests that engagement is primarily driven by transaction frequency, with revolving balance and total spending also playing significant roles depending on the analytical approach.
 - **Business Impact:** These insights allow businesses to refine marketing strategies by prioritizing customers with high transaction frequency. Customers with a high revolving balance may respond well to financial incentives, while high spenders can be targeted with exclusive offers. By tailoring engagement efforts based on these factors, businesses can optimize campaign effectiveness and improve customer retention.
