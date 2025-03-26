@@ -1,4 +1,4 @@
-Machine Learning for Personalized Marketing Campaigns in Banking
+# Machine Learning for Personalized Marketing Campaigns in Banking
 
 ## Table of Contents
 1. [Project Overview](#project-overview)
